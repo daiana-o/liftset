@@ -130,3 +130,17 @@ flowchart LR
 
 If it would be better to use codable and filemanager for storage. Would need to see how it would affect the files and management of it
 
+## 7. Demo
+
+
+<img width="1206" height="2622" alt="Screenshot iPhone 17 12-17-2026 at 1 19 28 AM" src="https://github.com/user-attachments/assets/0e696f8d-e35a-412e-8d6c-87012685c28f" />
+<img width="1206" height="2622" alt="Screenshot iPhone 17 12-17-2026 at 1 19 21 AM" src="https://github.com/user-attachments/assets/9f57de31-ea36-4be2-bab3-adcbe1d6e9fc" />
+<img width="1206" height="2622" alt="Screenshot iPhone 17 12-17-2026 at 1 19 13 AM" src="https://github.com/user-attachments/assets/bb5dcadd-274b-4e6b-b979-052bad429e50" />
+<img width="1206" height="2622" alt="Screenshot iPhone 17 12-17-2026 at 1 19 01 AM" src="https://github.com/user-attachments/assets/33ce87d5-084b-417f-ba8a-95dcc3f688c8" />
+
+
+
+
+
+
+
