@@ -103,7 +103,7 @@ Comparing weights with hormonal time and changes
 ### Front end
 - **Surface:** Mobile - IOS APP
 - **Tools:** Swift, SwiftUI, Xcode, VScode
-- **Why:** *How does this fit where and when I have the problem?*
+- **Why:** *How does this fit where and when I have the problem?* I have an IPhone so it makes it convenient to open an app
 
 ### Back end
 | Piece | Choice | Why |
